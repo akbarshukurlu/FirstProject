@@ -1,5 +1,5 @@
 ﻿Console.WriteLine("Hello, World!");
 
-int num1 = 1;
-int num2 = 18;
+int num1 = int.Parse(Console.ReadLine());
+int num2 = int.Parse(Console.ReadLine());
 Console.WriteLine(num1 + num2);
